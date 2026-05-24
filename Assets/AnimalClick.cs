@@ -25,6 +25,7 @@ public class AnimalClick : MonoBehaviour
         //Debug.Log(gameObject.name + " ������ˣ�");
         //Debug.Log("����¼�������" + this.gameObject.name);
         Debug.Log(gameObject.name);
+        Debug.Log("update");
         GameObject clickedAnimal = this.gameObject;
 
         if (yellowCheckManager != null)
