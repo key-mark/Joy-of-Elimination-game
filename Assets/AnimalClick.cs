@@ -22,14 +22,15 @@ public class AnimalClick : MonoBehaviour
 
     public void MyClick(BaseEventData data)
     {
-        //Debug.Log(gameObject.name + " ±»µã»÷ÁË£¡");
-        //Debug.Log("µã»÷ÊÂ¼þ´¥·¢£º" + this.gameObject.name);
+        //Debug.Log(gameObject.name + " ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë£ï¿½");
+        //Debug.Log("ï¿½ï¿½ï¿½ï¿½Â¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" + this.gameObject.name);
+        Debug.Log(gameObject.name);
         GameObject clickedAnimal = this.gameObject;
 
         if (yellowCheckManager != null)
         {
-            //Debug.Log( " ¸Ä±ä»Æ¿ò×´Ì¬£¡");
-            yellowCheckManager.ToggleYellowCheck(gameObject); // ÇÐ»»Ð¡»Æ¿òµÄÏÔÊ¾×´Ì¬
+            //Debug.Log( " ï¿½Ä±ï¿½Æ¿ï¿½×´Ì¬ï¿½ï¿½");
+            yellowCheckManager.ToggleYellowCheck(gameObject); // ï¿½Ð»ï¿½Ð¡ï¿½Æ¿ï¿½ï¿½ï¿½ï¿½Ê¾×´Ì¬
         }
         ChangeAnimals.clickedAnimal = this.gameObject.transform;
         ChangeAnimals.AddAnimal();
